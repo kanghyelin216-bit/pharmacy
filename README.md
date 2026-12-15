@@ -3,9 +3,8 @@
 > 전국 약국을 **지역 · 요일 · 이름**으로 검색하고, **지금 영업 중인지** 바로 확인한 뒤, 자주 가는 약국은 **북마크 + 한줄 메모**로 저장하는 웹앱입니다.
 
 ## 🔗 배포 주소
-- **GitHub Pages**: https://[GitHub아이디].github.io/[레파지토리명]/
-- **GitHub Repository**: https://github.com/[GitHub아이디]/[레파지토리명]
-
+- **GitHub Pages**: https://kanghyelin216-bit.github.io/pharmacy/
+- **GitHub Repository**: https://github.com/kanghyelin216-bit/pharmacy/
 ## 📌 선택한 Open API
 | 항목 | 내용 |
 | --- | --- |
