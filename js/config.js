@@ -10,7 +10,7 @@ export const CONFIG = {
   PUBLIC_DATA: {
     // 공공데이터포털 > 마이페이지 > 활용신청 현황 > '일반 인증키(Decoding)' 를 붙여넣으세요.
     // (Encoding 키를 넣어도 코드에서 자동으로 처리합니다)
-    SERVICE_KEY: "여기에_공공데이터포털_인증키를_붙여넣으세요",
+    SERVICE_KEY: "ec3f7ef297eb3f592b66a248f3cdfc87a34e5e89a4950965a1d1c484fd6d6423",
 
     // HTTPS 필수 (GitHub Pages는 https → http 호출 시 Mixed Content 오류 발생)
     BASE_URL: "https://apis.data.go.kr/B552657/ErmctInsttInfoInqireService",
@@ -23,12 +23,14 @@ export const CONFIG = {
   //    Firebase 콘솔 > 프로젝트 설정 > 내 앱(웹) > SDK 설정 및 구성 에서 복사
   // ------------------------------------------------------------
   FIREBASE: {
-    apiKey: "여기에_FIREBASE_API_KEY",
-    authDomain: "your-project.firebaseapp.com",
-    projectId: "your-project",
-    storageBucket: "your-project.appspot.com",
-    messagingSenderId: "000000000000",
-    appId: "1:000000000000:web:xxxxxxxxxxxxxxxx",
+    apiKey: "AIzaSyAqyEkESAxy_v2EP78N1__uIAkImWMS8eE",
+    authDomain: "myproject-83411.firebaseapp.com",
+    databaseURL: "https://myproject-83411-default-rtdb.asia-southeast1.firebasedatabase.app",
+    projectId: "myproject-83411",
+    storageBucket: "myproject-83411.firebasestorage.app",
+    messagingSenderId: "87585253690",
+    appId: "1:87585253690:web:dab4a3561a2e3cdfccc803"
+
   },
 
   // ------------------------------------------------------------
